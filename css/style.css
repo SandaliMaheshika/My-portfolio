@@ -607,6 +607,29 @@
         margin-left: 10px;
     }
 
+    .project-buttons {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .project-link {
+        color: var(--primary-color);
+        font-size: 13px;
+        font-weight: 700;
+        transition: 0.3s;
+    }
+
+    .github-link {
+        color: var(--secondary-color);
+    }
+
+    .project-link:hover {
+        transform: translateY(-3px);
+        opacity: 0.75;
+    }
 
     /* ================================
     9. Contact Section
@@ -964,3 +987,42 @@
         opacity: 1;
         transform: translateY(0);
     }
+
+    .project-image {
+        width: 100%;
+        height: 220px;
+        overflow: hidden;
+        border-radius: 12px;
+    }
+
+    .project-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+    }
+
+    .project-card:hover .project-image img {
+        transform: scale(1.05);
+    }
+
+    
+
+    .projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+@media (max-width: 992px) {
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+}
