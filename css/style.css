@@ -322,7 +322,7 @@
         margin-bottom: 60px;
         max-width: 1000px;
         margin: 0 auto 40px;
-        
+
     }
 
 
@@ -339,7 +339,7 @@
         font-size: 38px;
         color: var(--secondary-color);
         font-weight: 800;
-        
+
     }
 
     .section-title h2 span {
@@ -438,48 +438,83 @@
     }
 
     /* ================================
-    6. Skills Section
-    ================================ */
+   6. Skills Section
+================================ */
 
     .skills {
         background-color: var(--background-color);
     }
 
     .skills-container {
-        max-width: 1000px;
+        max-width: 950px;
         margin: auto;
 
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        gap: 25px;
+        gap: 18px;
     }
 
     .skill-card {
+        position: relative;
         background-color: var(--card-color);
-        padding: 35px 20px;
-        text-align: center;
+        padding: 28px 20px;
+
+        display: flex;
+        align-items: center;
+        gap: 18px;
+
         border: 1px solid var(--border-color);
         border-radius: 10px;
-        transition: 0.3s;
+
+        transition: all 0.35s ease;
+        overflow: hidden;
     }
+
+    /* Gold Top Border */
+
+    .skill-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 3px;
+        background-color: var(--primary-color);
+        transition: width 0.35s ease;
+    }
+
+    .skill-card:hover::before {
+        width: 100%;
+    }
+
+    /* Skill Icon */
 
     .skill-card i {
-        font-size: 40px;
+        font-size: 30px;
         color: var(--primary-color);
-        margin-bottom: 15px;
+        transition: transform 0.35s ease;
     }
+
+    /* Skill Name */
 
     .skill-card h3 {
-        font-size: 17px;
+        font-size: 15px;
+        font-weight: 700;
         color: var(--secondary-color);
+        margin: 0;
     }
+
+    /* Hover Effect */
 
     .skill-card:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+        transform: translateY(-5px);
         border-color: var(--primary-color);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
     }
 
+    .skill-card:hover i {
+        transform: scale(1.12);
+    }
 
     /* ================================
     7. Projects Section
@@ -841,6 +876,7 @@
 
         .skills-container {
             grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
         }
 
         .projects-container {
@@ -889,8 +925,23 @@
             height: 270px;
         }
 
-        .skills-container {
-            grid-template-columns: 1fr;
+        @media (max-width: 480px) {
+            .skills-container {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px;
+            }
+
+            .skill-card {
+                padding: 20px 10px;
+            }
+
+            .skill-card i {
+                font-size: 27px;
+            }
+
+            .skill-card h3 {
+                font-size: 13px;
+            }
         }
 
         .btn-primary,
