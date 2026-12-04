@@ -631,10 +631,8 @@
         opacity: 0.75;
     }
 
-  
-   /*  Contact Section */
 
-
+    /*  Contact Section */
     .contact {
         background-color: var(--background-color);
     }
@@ -650,22 +648,46 @@
     }
 
     /* Contact Information Card */
+    /* Contact Cards */
+
     .contact-info,
     .contact-form {
+        position: relative;
         background: var(--card-color);
-        border: 1.5px solid var(--border-color);
-        border-radius: 15px;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
         padding: 35px;
-        transition: all 0.3s ease;
+        transition: all 0.35s ease;
+        overflow: hidden;
     }
 
-    /* Mouse Hover Effect */
+    /* Gold Top Border Animation */
+
+    .contact-info::before,
+    .contact-form::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 3px;
+        background: var(--primary-color);
+        transition: width 0.35s ease;
+    }
+
+    /* Mouse Hover */
+
     .contact-info:hover,
     .contact-form:hover {
+        transform: translateY(-5px);
         border-color: var(--primary-color);
-        transform: translateY(-6px);
-        box-shadow: 0 8px 25px rgba(196, 154, 85, 0.15);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
     }
+
+
+
+    /* Mouse Hover Effect */
+
 
     .contact-number {
         display: inline-block;
@@ -809,6 +831,60 @@
         color: var(--light-text);
         font-size: 13px;
         margin-bottom: 25px;
+    }
+
+    /* Mouse Hover */
+
+    .contact-info:hover,
+    .contact-form:hover {
+        transform: translateY(-5px);
+        border-color: var(--primary-color);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    }
+
+    .contact-info:hover::before,
+    .contact-form:hover::before {
+        width: 100%;
+    }
+
+
+    /* Contact Cards - Final Fix */
+
+    .contact-info,
+    #contactForm {
+        position: relative;
+        background: var(--card-color);
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+        padding: 35px;
+        overflow: hidden;
+        transition: all 0.35s ease;
+    }
+
+    /* Gold Top Border */
+    .contact-info::before,
+    #contactForm::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 3px;
+        background: var(--primary-color);
+        transition: width 0.35s ease;
+    }
+
+    /* Hover Effect */
+    .contact-info:hover,
+    #contactForm:hover {
+        transform: translateY(-5px);
+        border-color: var(--primary-color);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .contact-info:hover::before,
+    #contactForm:hover::before {
+        width: 100%;
     }
 
     /* Form Groups */

@@ -65,3 +65,54 @@ window.addEventListener("scroll", updateActiveLink);
 // Initial Check
 
 updateActiveLink();
+
+
+// Contact Form Submission
+
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+
+    contactForm.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        const submitButton = contactForm.querySelector("button[type='submit']");
+
+        submitButton.disabled = true;
+        submitButton.innerHTML = "Sending...";
+
+        try {
+
+            const response = await fetch(contactForm.action, {
+                method: "POST",
+                body: new FormData(contactForm),
+                headers: {
+                    "Accept": "application/json"
+                }
+            });
+
+            if (response.ok) {
+
+                alert("Your message has been sent successfully!");
+
+                contactForm.reset();
+
+            } else {
+
+                alert("Message sending failed. Please try again.");
+
+            }
+
+        } catch (error) {
+
+            alert("Something went wrong. Please try again.");
+
+        }
+
+        submitButton.disabled = false;
+        submitButton.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
+
+    });
+
+}
