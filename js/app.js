@@ -67,6 +67,41 @@ window.addEventListener("scroll", updateActiveLink);
 updateActiveLink();
 
 
+// Dark Mode Toggle
+
+const themeToggle = document.getElementById("themeToggle");
+const themeIcon = themeToggle.querySelector("i");
+
+// Load Saved Theme
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+    themeIcon.classList.replace("fa-moon", "fa-sun");
+}
+
+// Button Click Event
+themeToggle.addEventListener("click", function () {
+
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+
+        themeIcon.classList.replace("fa-moon", "fa-sun");
+
+        localStorage.setItem("theme", "dark");
+
+    } else {
+
+        themeIcon.classList.replace("fa-sun", "fa-moon");
+
+        localStorage.setItem("theme", "light");
+
+    }
+
+});
+
+
 // Contact Form Submission
 
 const contactForm = document.getElementById("contactForm");
