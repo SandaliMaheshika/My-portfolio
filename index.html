@@ -28,9 +28,7 @@
     <header class="header">
         <nav class="navbar">
 
-            <a href="#home" class="logo">
-                M.
-            </a>
+            <a href="#home" class="logo">M.</a>
 
             <ul class="nav-links">
                 <li><a href="#home" class="active">Home</a></li>
@@ -40,44 +38,106 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <button id="themeToggle" class="theme-btn">
-                <i class="fa-solid fa-moon"></i>
-            </button>
+            <div class="nav-actions">
+
+                <button id="themeToggle" class="theme-btn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="#contact" class="talk-btn">
+                    <i class="fa-regular fa-comment-dots"></i>
+                    Let's Talk
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
 
         </nav>
     </header>
-
     <!-- Main -->
     <main>
 
         <!-- Home Section -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-                <p class="hero-subtitle"> WELCOME TO MY PORTFOLIO</p>
+        <section class="hero" id="home">
 
-                <h1>
-                    Hello, I'm <br>
-                    <span>Maheshika</span>
-                </h1>
-                <p class="hero-description">Creating modern digital experiences through code, creativity, and
-                    innovation.</p>
+            <div class="hero-container">
 
-                <div class="hero-buttons">
+                <!-- Left Content -->
+                <div class="hero-content">
 
-                    <a href="#projects" class="btn-primary">
-                        View My Projects
-                    </a>
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-sparkles"></i>
+                        WELCOME TO MY PORTFOLIO
+                    </div>
 
-                    <a href="assets/cv.pdf" class="btn-secondary">
-                        Download CV
-                    </a>
+                    <h1>
+                        Hello, I'm
+                        <span>Maheshika</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Creating modern digital experiences through code,
+                        creativity, and innovation.
+                    </p>
+
+                    <!-- Buttons -->
+                    <div class="hero-buttons">
+
+                        <a href="assets/cv.pdf" download class="btn-primary">
+                            <i class="fa-solid fa-download"></i>
+                            Download CV
+                        </a>
+
+                        <a href="#about" class="btn-secondary">
+                            <i class="fa-solid fa-user"></i>
+                            About Me
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </a>
+
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="hero-social">
+
+                        <a href="https://github.com/SandaliMaheshika" target="_blank" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/maheshika1964" target="_blank" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="mailto:sandalimaheshika311@gmail.com" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+
+                        <a href="#projects" aria-label="Projects">
+                            <i class="fa-solid fa-code"></i>
+                        </a>
+
+                    </div>
 
                 </div>
+
+
+                <!-- Right Profile Image -->
+                <div class="hero-image">
+
+                    <div class="image-circle"></div>
+
+                    <div class="image-ring"></div>
+
+                    <img src="assests/img/mt photo.jpeg.png" alt="Maheshika Profile">
+
+                </div>
+
             </div>
 
-            <div class="hero-image">
-                <img src="assests\img\mt photo.jpeg.png" alt="My Profile Photo">
-            </div>
+            <!-- Scroll Indicator -->
+            <a href="#about" class="scroll-indicator">
+                <span></span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
 
         </section>
 
@@ -269,7 +329,8 @@
                 <article class="project-card">
 
                     <div class="project-image">
-                        <img src="assests/img/employee.png" alt="Employee Management System">
+                        <img src="assests\img\26df3dc3-5b42-4123-a403-00f8877ffe99.png"
+                            alt="Employee Management System">
                     </div>
 
                     <div class="project-info">
@@ -278,6 +339,8 @@
 
                         <div class="project-tags">
                             <span>HTML</span>
+                            <span>API</span>
+                            <span>CSS</span>
                             <span>Bootstrap</span>
                             <span>JavaScript</span>
                         </div>
@@ -300,7 +363,7 @@
                 <article class="project-card">
 
                     <div class="project-image">
-                        <img src="assests/img/chatbot.png" alt="Chatbot Project">
+                        <img src="assests\img\4e49d207-3563-48ba-a51e-f912b25e43cf.png" alt="Chatbot Project">
                     </div>
 
                     <div class="project-info">
@@ -335,7 +398,7 @@
                     </div>
                 </article>
 
-                <article class="project-card">
+                <!-- <article class="project-card">
 
                     <div class="project-image">
                         <img src="assests/img/defense-system.png" alt="Defense System Project">
@@ -372,7 +435,7 @@
 
                         </div>
                     </div>
-                </article>
+                </article> -->
 
 
             </div>
