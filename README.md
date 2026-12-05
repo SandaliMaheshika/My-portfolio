@@ -1,4 +1,4 @@
-# 💼 Personal Portfolio Website
+# Portfolio Website
 A modern, responsive personal portfolio website designed to showcase my technical skills, projects, educational background, and professional profile through a clean and elegant user interface.
 
 ## 📌 About the Project
